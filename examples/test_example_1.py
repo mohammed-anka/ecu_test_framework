@@ -2,7 +2,7 @@
 
 from automotive import CanFrame
 
-# Dummy
+
 def test_status_frame_value():
     frame = CanFrame(arbitration_id=0x180, data=b"\x01\x02")
 
