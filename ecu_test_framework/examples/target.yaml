@@ -1,0 +1,18 @@
+framework:
+  name: ecu-test-framework
+  version: 0.1
+
+bench:
+  name: bench_1
+  backend: simulation
+
+ecu:
+  name: example-ecu
+  doip_host: 127.0.0.1
+  doip_port: 13400
+  logical_address: 0x0E80
+  tester_address: 0x0E00
+
+safety:
+  mode: observe
+  allow_physical_writes: false
